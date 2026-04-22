@@ -19,8 +19,8 @@ drop_ratios = [0.2]
 seed = [42,43,44,45, 46]
 
 # CLI args
-gpu = sys.argv[1]       # e.g. "0"
-grad_clip = float(sys.argv[2]) if sys.argv[2] != "inf" else float("inf")
+gpu = 0       # e.g. "0"
+grad_clip = float("inf")
 
 # Device string for main()
 device = f"cuda:{gpu}"
