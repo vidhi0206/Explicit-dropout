@@ -3,31 +3,25 @@ Explicit Dropout: Deterministic Regularization for Transformer Architectures
 
 
 ## Dependencies
-numpy==2.2.6
-scipy==1.15.3
-scikit-learn==1.7.2
-pillow==12.1.0
-tqdm==4.67.1
-
-torch==2.9.1
-torchvision==0.24.1
-triton==3.5.1
-
-continual-inference==0.17.1
-continual-transformers==0.4.1
-
-tensorboard-logger==0.1.0
-
-sympy==1.14.0
-networkx==3.4.2
-mpmath==1.3.0
-
-jinja2==3.1.6
-filelock==3.20.3
-fsspec==2026.1.0
-protobuf==6.33.4
-
-typing-extensions==4.15.0
+numpy==2.2.6 \
+scipy==1.15.3 \
+scikit-learn==1.7.2 \
+pillow==12.1.0 \
+tqdm==4.67.1 \
+torch==2.9.1 \
+torchvision==0.24.1 \
+triton==3.5.1\
+continual-inference==0.17.1\
+continual-transformers==0.4.1\
+tensorboard-logger==0.1.0\
+sympy==1.14.0\
+networkx==3.4.2\
+mpmath==1.3.0\
+jinja2==3.1.6\
+filelock==3.20.3\
+fsspec==2026.1.0\
+protobuf==6.33.4\
+typing-extensions==4.15.0\
 six==1.17.0
 
 
